@@ -8,7 +8,9 @@ The current structure
 
 The table *EQ_Parameter* contains parameters for the system.
 
-There is one parameter in this table for each actual parameter downloaded to the PLC
+There is one parameter in this table for each actual parameter downloaded to the PLC parameters specify where they are downloaded to in the _EQ_PR_ControllerIndex_ field.
+
+There can easily be multiple parameters for the same controller index  **??Whats to stop one download having multiple values for the same controller index??**
 
 These parameters have types which can be 
 
@@ -24,4 +26,7 @@ Although there is a potentially one to many relation between *EQ_Parameter* and 
 
 **??What does it even mean for an equipment parameter to have two values??**
 
-Parameters are mapped to unit procedures operations and phases
+Equipment parameters are defined completely in the equipment model.  They do not depend on recipes.  The value for the X parameter in the Y unit procedure is always Z regardless of what recipe that unit procedure is used on.
+
+Parameters are mapped to unit procedures operations and phases.  These Mappings are many to many.  This means that potentially one equipment parameter - with its value can be used by many different unit procedures, operations and phases.  And one unit procedure, operation or phase can use many parameters.
+
