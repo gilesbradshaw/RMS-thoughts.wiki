@@ -67,3 +67,11 @@ If it is a requirement that we can change one parameter value and update multipl
 The tables would now look something like this..
 
 ![](https://github.com/gilesbradshaw/RMS-thoughts/blob/master/pictures/Equipment%20model%20with%20common%20values.png?raw=true)
+
+No parameter table
+==================
+
+could we remove the parameter table completely like this...
+
+![](https://github.com/gilesbradshaw/RMS-thoughts/blob/master/pictures/equipment%20model%20without%20parameters.png?raw=true)
+
