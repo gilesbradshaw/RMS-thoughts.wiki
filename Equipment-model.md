@@ -1,3 +1,5 @@
+The equipment model divides the equipment into units units can run unit procedures, operations and phases.  The equipment model relates parameters to these.  Parameters are downloaded to the PLC when a recipe is run.
+
 The current structure
 =====================
 
