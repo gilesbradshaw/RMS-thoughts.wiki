@@ -14,3 +14,16 @@ Current structure
 =================
 
 ![](https://github.com/gilesbradshaw/RMS-thoughts/blob/master/pictures/Existing%20recipe%20model.png?raw=true)
+
+**There is a one to many relation between rc_parameter and rc_parametervalue** this appears to be redundant - it is meaningless for one parameter to have multiple values.
+
+Recipe parameters are not shared between multiple recipes ie updating one does not update those in other recipes.
+
+Peter's Proposal
+================
+
+As for the equipment model the actual values for the parameters are now specified in the mappings tables we lose the common parameters table (this really corresponds to the final option for the equipment model with no parameters table at all.
+
+The mappings tables now have related tables for exceptions (i've not shown the one for phases)
+
+![](https://github.com/gilesbradshaw/RMS-thoughts/blob/master/pictures/New%20recipe%20model.png?raw=true)
