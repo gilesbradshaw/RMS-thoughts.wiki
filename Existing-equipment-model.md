@@ -30,3 +30,21 @@ Equipment parameters are defined completely in the equipment model.  They do not
 
 Parameters are mapped to unit procedures operations and phases.  These Mappings are many to many.  This means that potentially one equipment parameter - with its value can be used by many different unit procedures, operations and phases.  And one unit procedure, operation or phase can use many parameters.
 
+However one operation cannot have the same parameter mapped to it twice, nor can one phase or one unitprocedure.
+
+Peter's proposal wrt equipment parameters
+-----------------------------------------
+
+Parameters effectively become parameter types, they no longer have values nor specify controller indexes
+
+**??but where are values and controller indexes specified??**
+
+values and controller indexes would now be specified in the mapping tables.  These could now contain the same parameter (type) more than once however controller indexes would be unique to an operation/unit procedure/phase.
+
+What's the pros and cons of this?
+--------------------------------
+
+
+
+You would ensure that controller indexes are unique in operations/parameters and phases at the moment I dont think they are..
+
