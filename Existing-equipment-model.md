@@ -44,7 +44,23 @@ values and controller indexes would now be specified in the mapping tables.  The
 What's the pros and cons of this?
 --------------------------------
 
+### pros
 
+You would ensure that controller indexes are unique in operations  unitprocedures and phases at the moment I don't think they are..
 
-You would ensure that controller indexes are unique in operations/parameters and phases at the moment I dont think they are..
+You'd have a much smaller parameters table
 
+You'd lose the parameter_values table (however see below)
+
+### cons
+
+You'd lose the opportunity of changing a property of a parameter (eq value/controllerindex) and having it change in multiple phases, operations unitprocedures
+
+new design (operation unit procedure and phase tables not shown for simplicity)
+
+![](https://github.com/gilesbradshaw/RMS-thoughts/blob/master/pictures/New%20equipment%20model.png?raw=true)
+
+Common values
+-------------
+
+If it is a requirement that we can change one parameter value and update multiple unit procedures/ operations and phases then we could have another table of values.  For example one value could be 'boiling point' and set to 100.  A mapping could then refer to this for it's value.  Hence we could change the boiling point to 101 and have it change in multiple locations.
