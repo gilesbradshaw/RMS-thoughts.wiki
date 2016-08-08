@@ -1,8 +1,5 @@
-RMS equipment model
-====================
-
 The current structure
----------------------
+=====================
 
 ![](https://github.com/gilesbradshaw/RMS-thoughts/blob/master/pictures/Existing%20Equipment%20Model.png)
 
@@ -33,7 +30,7 @@ Parameters are mapped to unit procedures operations and phases.  These Mappings 
 However one operation cannot have the same parameter mapped to it twice, nor can one phase or one unitprocedure.
 
 Peter's proposal wrt equipment parameters
------------------------------------------
+=========================================
 
 Parameters effectively become parameter types, they no longer have values nor specify controller indexes
 
@@ -42,9 +39,9 @@ Parameters effectively become parameter types, they no longer have values nor sp
 values and controller indexes would now be specified in the mapping tables.  These could now contain the same parameter (type) more than once however controller indexes would be unique to an operation/unit procedure/phase.
 
 What's the pros and cons of this?
---------------------------------
+=================================
 
-### pros
+## pros
 
 You would ensure that controller indexes are unique in operations  unitprocedures and phases at the moment I don't think they are..
 
@@ -52,7 +49,7 @@ You'd have a much smaller parameters table
 
 You'd lose the parameter_values table (however see below)
 
-### cons
+## cons
 
 You'd lose the opportunity of changing a property of a parameter (eq value/controllerindex) and having it change in multiple phases, operations unitprocedures
 
@@ -61,7 +58,7 @@ new design (operation unit procedure and phase tables not shown for simplicity)
 ![](https://github.com/gilesbradshaw/RMS-thoughts/blob/master/pictures/New%20equipment%20model.png?raw=true)
 
 Common values
--------------
+=============
 
 If it is a requirement that we can change one parameter value and update multiple unit procedures/ operations and phases then we could have another table of values.  For example one value could be 'boiling point' and set to 100.  A mapping could then refer to this for it's value.  Hence we could change the boiling point to 101 and have it change in multiple locations.
 
