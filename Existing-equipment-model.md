@@ -64,3 +64,7 @@ Common values
 -------------
 
 If it is a requirement that we can change one parameter value and update multiple unit procedures/ operations and phases then we could have another table of values.  For example one value could be 'boiling point' and set to 100.  A mapping could then refer to this for it's value.  Hence we could change the boiling point to 101 and have it change in multiple locations.
+
+The tables would now look something like this..
+
+![](https://github.com/gilesbradshaw/RMS-thoughts/blob/master/pictures/Equipment%20model%20with%20common%20values.png?raw=true)
